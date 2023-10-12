@@ -10,4 +10,4 @@
 
 * [이슈 컨벤션](https://www.notion.so/Issues-788fff0e0ad34dabb40175b2107e0b61)
 
-* [PR 컨벤션] (https://www.notion.so/PR-8bfc9f27d66c4dc28c0a273a5ac4fd9b)
+* [PR 컨벤션](https://www.notion.so/PR-8bfc9f27d66c4dc28c0a273a5ac4fd9b)
