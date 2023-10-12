@@ -1,3 +1,13 @@
+### Home
+
+* [칸반보드](https://github.com/orgs/LESSERAFIM-Aespa/projects/2)
+
+* [issue](https://github.com/LESSERAFIM-Aespa/TripMate/issues)
+
+* [PR](https://github.com/LESSERAFIM-Aespa/TripMate/pulls?q=is%3Apr+is%3Aclosed)
+
+* [Actions](https://github.com/LESSERAFIM-Aespa/TripMate/actions)
+
 ### TripMate
 
 * [팀 노션](https://www.notion.so/LE-SSERAFIM_4-1b340220beaf4d55997e8f899cdac00b)
